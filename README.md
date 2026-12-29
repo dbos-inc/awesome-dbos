@@ -30,6 +30,7 @@
 - [Moving from AWS Lambda to DBOS: Embracing Truly Serverless Development](https://www.tmg.io/insights/articles/moving-to-dbos/) - Alex Shwe (TMG)
 - [DBOS: A Better Way to Build Applications](https://www.infoworld.com/article/3715410/dbos-a-better-way-to-build-applications.html) - Martin Heller (InfoWorld)
 - [Build resilient AI workflows with DBOS and Fujitsu Enterprise Postgres](https://www.postgresql.fastware.com/blog/build-resilient-ai-workflows-with-dbos-and-fujitsu-enterprise-postgres) - Greg Nancarrow (Fujitsu)
+- [Chaos testing a distributed job queue: 42 tests and a production checklist](https://shipykit.com/blog/chaos-testing-job-queue) - Harutyun Avetisyan (ShipyKit)
 
 ### Podcasts
 - [Turing Award Winner: Postgres, Disagreeing with Google, Future Problems | Mike Stonebraker](https://www.youtube.com/watch?v=YPObBOwIrHk&t=24s) - The Peterman Pod
